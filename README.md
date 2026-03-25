@@ -130,11 +130,7 @@ src/main/java/{groupId}/
 
 ## 📚 参考にしたプロジェクト
 
-- [LuckPerms](https://github.com/lucko/LuckPerms)
-- [ViaVersion](https://github.com/ViaVersion/ViaVersion)
-- [GeyserMC](https://github.com/GeyserMC/Geyser)
-- [ProtocolLib](https://github.com/dmulloy2/ProtocolLib)
-- [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI)
+- [minecraft-plugin-maker](https://github.com/appipinopi/minecraft-plugin-maker)
 
 ## 📖 ドキュメント
 
@@ -154,7 +150,7 @@ MIT License - 詳細は [LICENSE](LICENSE) をご覧ください。
 
 ## 👤 作成者
 
-**MCPMOP_appi** - [GitHub](https://github.com/appipinopi)
+**appipinopi** - [GitHub](https://github.com/appipinopi)
 
 ---
 
