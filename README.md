@@ -154,7 +154,7 @@ MIT License - 詳細は [LICENSE](LICENSE) をご覧ください。
 
 ## 👤 作成者
 
-**MCPMOP_appi** - [GitHub](https://github.com/MCPMOP_appi)
+**MCPMOP_appi** - [GitHub](https://github.com/appipinopi)
 
 ---
 
